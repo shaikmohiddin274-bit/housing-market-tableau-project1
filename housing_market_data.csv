@@ -1,0 +1,24 @@
+Date,Region,Median_House_Price,Monthly_Sales_Units,Inventory_Months,Average_Interest_Rate,Market_Type
+2025-01-01,North,410000,150,3.5,5.5,Seller Market
+2025-02-01,North,415000,148,3.2,5.5,Seller Market
+2025-03-01,North,422000,155,2.9,5.7,Seller Market
+2025-04-01,North,420000,142,4.1,6.0,Balanced Market
+2025-05-01,North,412000,130,4.8,6.2,Balanced Market
+2025-06-01,North,405000,118,5.5,6.5,Balanced Market
+2025-07-01,North,398000,105,6.2,6.8,Buyer Market
+2025-08-01,North,390000,98,6.8,7.0,Buyer Market
+2025-09-01,North,385000,92,7.2,7.2,Buyer Market
+2025-10-01,North,388000,95,6.5,7.0,Buyer Market
+2025-11-01,North,395000,110,5.1,6.5,Balanced Market
+2025-12-01,North,402000,125,4.3,6.2,Balanced Market
+2025-01-01,South,350000,180,4.2,5.5,Balanced Market
+2025-02-01,South,352000,175,4.0,5.5,Balanced Market
+2025-03-01,South,358000,185,3.8,5.7,Seller Market
+2025-04-01,South,355000,168,4.5,6.0,Balanced Market
+2025-05-01,South,348000,150,5.2,6.2,Balanced Market
+2025-06-01,South,340000,135,5.9,6.5,Balanced Market
+2025-07-01,South,335000,120,6.5,6.8,Buyer Market
+2025-08-01,South,331000,112,7.0,7.0,Buyer Market
+2025-10-01,South,332000,115,6.7,7.0,Buyer Market
+2025-11-01,South,339000,130,5.5,6.5,Balanced Market
+2025-12-01,South,345000,145,4.8,6.2,Balanced Market
